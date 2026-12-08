@@ -1,0 +1,32 @@
+name: fair_chess
+description: Честные шахматы — игра с ботами и бесплатный оффлайн-анализ партий.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Логика шахмат: правила, FEN, SAN, PGN (lichess)
+  dartchess: ^0.14.0
+  # Доска (lichess). 11.x уже вышла, но API стартового кода проверен на 10.3
+  chessground: ^10.3.0
+  # Нативный Stockfish 19 для Android/iOS (lichess). flavor light = сеть ~1 МБ в APK, без загрузок
+  multistockfish: ^0.7.0
+  # Локальная БД: дневник ошибок, сохранённые партии
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  # Импорт партий с Lichess / Chess.com
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  # assets:
+  #   - assets/openings/   # сюда позже положить TSV из lichess-org/chess-openings (CC0)
