@@ -2,10 +2,10 @@ import 'package:chessground/chessground.dart';
 import 'package:dartchess/dartchess.dart';
 import 'package:flutter/material.dart';
 
-import '../analysis/chess_utils.dart';
-import '../data/journal_db.dart';
-import '../engine/stockfish_service.dart';
-import 'play_screen.dart' show gameDataFor;
+import 'chess_utils.dart';
+import 'journal_db.dart';
+import 'stockfish_service.dart';
+
 
 /// «Попробуй найти лучший ход сам»: подсказка открывается только по запросу.
 /// Засчитываем не только ход движка, но и любой ход, почти не уступающий ему (≤ 40 сп).
