@@ -1,7 +1,7 @@
 import 'package:chessground/chessground.dart';
 import 'package:flutter/material.dart';
 
-import 'ui/home_screen.dart';
+import 'home_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
