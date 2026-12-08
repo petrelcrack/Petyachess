@@ -24,7 +24,7 @@ class FairChessApp extends StatelessWidget {
       theme: ThemeData(colorSchemeSeed: const Color(0xFF2E6B4F), useMaterial3: true),
       darkTheme: ThemeData(
           colorSchemeSeed: const Color(0xFF2E6B4F), brightness: Brightness.dark, useMaterial3: true),
-      home: const HomeScreen(),
+      home: HomeScreen(),
     );
   }
 }
